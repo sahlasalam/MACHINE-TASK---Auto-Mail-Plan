@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-accent: 20 184 166;
+  --color-accent-hover: 13 148 136;
+  --color-surface: 248 250 252;
+  --color-ink: 30 41 59;
+  --color-muted: 100 116 139;
+  --radius: 0.5rem;
+  --radius-lg: 0.75rem;
+  --shadow-card: 0 1px 3px rgb(0 0 0 / 0.06);
+  --shadow-card-hover: 0 4px 12px rgb(0 0 0 / 0.08);
+}
+
+body {
+  margin: 0;
+  font-family: 'Outfit', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: rgb(var(--color-ink));
+  background: rgb(var(--color-surface));
+}
+
+/* subtle grid for auth pages */
+.bg-dots {
+  background-image: radial-gradient(rgb(148 163 184 / 0.25) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.input-focus {
+  @apply outline-none ring-2 ring-teal-500/30 border-teal-500;
+}
+
+.btn-primary {
+  @apply bg-teal-600 text-white font-medium rounded-lg px-4 py-2.5 hover:bg-teal-700 active:bg-teal-800 transition-colors disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.btn-ghost {
+  @apply text-slate-600 hover:bg-slate-100 hover:text-slate-800 rounded-lg px-3 py-2 text-sm transition-colors;
+}
+
+.btn-danger {
+  @apply bg-rose-600 text-white font-medium rounded-lg px-4 py-2 hover:bg-rose-700 transition-colors;
+}
+
+.card {
+  @apply bg-white rounded-xl border border-slate-200/80 shadow-[var(--shadow-card)];
+}
+
+.table-row-hover:hover {
+  background: rgb(248 250 252);
+}
